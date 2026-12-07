@@ -47,7 +47,7 @@
         <argLine></argLine>
         <runway-core.version>2026.06.22.230052</runway-core.version>
         <runway-codegen.version>2026.06.27.204441</runway-codegen.version>
-        <junit.version>5.14.4</junit.version>
+        <junit.version>5.14.5</junit.version>
         <jacoco.version>0.8.16</jacoco.version>
         <slf4j.version>1.7.36</slf4j.version>
         <sqlite-jdbc.version>3.54.1.0</sqlite-jdbc.version>
@@ -95,12 +95,12 @@
                 <plugin>
                     <groupId>org.codehaus.mojo</groupId>
                     <artifactId>build-helper-maven-plugin</artifactId>
-                    <version>3.8.0</version>
+                    <version>3.9.0</version>
                 </plugin>
                 <plugin>
                     <groupId>org.codehaus.mojo</groupId>
                     <artifactId>exec-maven-plugin</artifactId>
-                    <version>3.7.0</version>
+                    <version>3.8.0</version>
                 </plugin>
                 <plugin>
                     <groupId>org.jacoco</groupId>
@@ -110,7 +110,7 @@
                 <plugin>
                     <groupId>org.codehaus.mojo</groupId>
                     <artifactId>flatten-maven-plugin</artifactId>
-                    <version>1.9.0</version>
+                    <version>1.10.1</version>
                 </plugin>
             </plugins>
         </pluginManagement>
